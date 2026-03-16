@@ -1,41 +1,41 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\PAlpha\\TheaterTicketSystem\\",
+  "WorkspaceRootPath": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|e:\\palpha\\theaterticketsystem\\theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|e:\\palpha\\p-alpha-projects\\theaterticketsystem\\theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmseatassignment.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmbooking.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\dbhelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\dbhelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\dbhelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{4D744E9A-693A-44C4-A27D-3282305202A8}|TheaterTicketSystem\\TheaterTicketSystem.vbproj|solutionrelative:theaterticketsystem\\forms\\frmperformancemaster.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
@@ -52,11 +52,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "FrmSeatAssignment.vb",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
-              "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
+              "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-16T01:22:52.201Z",
               "EditorCaption": ""
@@ -65,72 +65,67 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "FrmSeatAssignment.vb [Design]",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb [Design]",
-              "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb [Design]",
+              "RelativeToolTip": "..\\..\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-16T01:16:09.989Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-03-16T01:16:09.989Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "FrmBooking.vb",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmBooking.vb",
-              "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
+              "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
               "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmBooking.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-16T01:08:09.601Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-16T01:08:09.601Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "FrmBooking.vb [Design]",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmBooking.vb",
               "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb [Design]",
-              "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmBooking.vb [Design]",
+              "RelativeToolTip": "..\\..\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmBooking.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-16T00:55:30.337Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-03-16T00:55:30.337Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Form1.vb [Design]",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Form1.vb",
               "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb [Design]",
-              "RelativeToolTip": "TheaterTicketSystem\\Form1.vb [Design]",
+              "RelativeToolTip": "..\\..\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-15T14:34:48.268Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-03-15T14:34:48.268Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Form1.vb",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Form1.vb",
-              "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
+              "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Form1.vb",
               "RelativeToolTip": "TheaterTicketSystem\\Form1.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-03-15T15:46:30.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T15:46:30.489Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "FrmPerformanceMaster.vb [Design]",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
               "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb [Design]",
-              "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb [Design]",
+              "RelativeToolTip": "..\\..\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-15T15:51:09.565Z"
             },
@@ -138,9 +133,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "DbHelper.vb",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\DbHelper.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\DbHelper.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\DbHelper.vb",
-              "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\DbHelper.vb",
+              "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\DbHelper.vb",
               "RelativeToolTip": "TheaterTicketSystem\\DbHelper.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
@@ -150,9 +145,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "FrmPerformanceMaster.vb",
-              "DocumentMoniker": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
+              "DocumentMoniker": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
-              "ToolTip": "E:\\PAlpha\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
+              "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
               "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmPerformanceMaster.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",

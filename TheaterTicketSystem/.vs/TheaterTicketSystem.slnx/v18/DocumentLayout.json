@@ -46,12 +46,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -60,7 +56,7 @@
               "RelativeDocumentMoniker": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "ToolTip": "E:\\PAlpha\\P-Alpha-projects\\TheaterTicketSystem\\TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
               "RelativeToolTip": "TheaterTicketSystem\\Forms\\FrmSeatAssignment.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-03-16T01:22:52.201Z",
               "EditorCaption": ""
